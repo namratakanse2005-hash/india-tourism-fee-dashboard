@@ -1,0 +1,220 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "p3_full_tbl",
+  "position": {
+    "x": 16,
+    "y": 420,
+    "z": 500,
+    "height": 288,
+    "width": 1248,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FEE_Monthly"
+                    }
+                  },
+                  "Property": "Month"
+                }
+              },
+              "queryRef": "FEE_Monthly.Month",
+              "nativeQueryRef": "Month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FEE_Monthly"
+                    }
+                  },
+                  "Property": "Quarter"
+                }
+              },
+              "queryRef": "FEE_Monthly.Quarter",
+              "nativeQueryRef": "Quarter"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FEE_Monthly"
+                    }
+                  },
+                  "Property": "Season"
+                }
+              },
+              "queryRef": "FEE_Monthly.Season",
+              "nativeQueryRef": "Season"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total FEE 2019"
+                }
+              },
+              "queryRef": "_Measures.Total FEE 2019",
+              "nativeQueryRef": "Total FEE 2019"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total FEE 2023"
+                }
+              },
+              "queryRef": "_Measures.Total FEE 2023",
+              "nativeQueryRef": "Total FEE 2023"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total FEE 2024"
+                }
+              },
+              "queryRef": "_Measures.Total FEE 2024",
+              "nativeQueryRef": "Total FEE 2024"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Delta vs 2023 ($ bn)"
+                }
+              },
+              "queryRef": "_Measures.Delta vs 2023 ($ bn)",
+              "nativeQueryRef": "Delta vs 2023 ($ bn)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Growth vs 2019 %"
+                }
+              },
+              "queryRef": "_Measures.Growth vs 2019 %",
+              "nativeQueryRef": "Growth vs 2019 %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Growth vs 2023 %"
+                }
+              },
+              "queryRef": "_Measures.Growth vs 2023 %",
+              "nativeQueryRef": "Growth vs 2023 %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Share of 2024 Total %"
+                }
+              },
+              "queryRef": "_Measures.Share of 2024 Total %",
+              "nativeQueryRef": "Share of 2024 Total %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FEE_Monthly"
+                    }
+                  },
+                  "Property": "Signal"
+                }
+              },
+              "queryRef": "FEE_Monthly.Signal",
+              "nativeQueryRef": "Signal"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Full Dataset — India Tourism Foreign Exchange Earnings (Table 2.9.3)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Published totals: 2019 $30.72 bn · 2023 $32.19 bn · 2024 $35.02 bn · vs 2019 +13.98% · vs 2023 +8.78%'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

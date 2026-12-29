@@ -1,0 +1,192 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "p4_feed_tbl",
+  "position": {
+    "x": 16,
+    "y": 442,
+    "z": 500,
+    "height": 266,
+    "width": 1248,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FEE_Monthly"
+                    }
+                  },
+                  "Property": "Month"
+                }
+              },
+              "queryRef": "FEE_Monthly.Month",
+              "nativeQueryRef": "Month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FEE_Monthly"
+                    }
+                  },
+                  "Property": "Signal"
+                }
+              },
+              "queryRef": "FEE_Monthly.Signal",
+              "nativeQueryRef": "Signal"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total FEE 2024"
+                }
+              },
+              "queryRef": "_Measures.Total FEE 2024",
+              "nativeQueryRef": "Total FEE 2024"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Delta vs 2019 ($ bn)"
+                }
+              },
+              "queryRef": "_Measures.Delta vs 2019 ($ bn)",
+              "nativeQueryRef": "Delta vs 2019 ($ bn)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Delta vs 2023 ($ bn)"
+                }
+              },
+              "queryRef": "_Measures.Delta vs 2023 ($ bn)",
+              "nativeQueryRef": "Delta vs 2023 ($ bn)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Growth vs 2019 %"
+                }
+              },
+              "queryRef": "_Measures.Growth vs 2019 %",
+              "nativeQueryRef": "Growth vs 2019 %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Growth vs 2023 %"
+                }
+              },
+              "queryRef": "_Measures.Growth vs 2023 %",
+              "nativeQueryRef": "Growth vs 2023 %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Share of 2024 Total %"
+                }
+              },
+              "queryRef": "_Measures.Share of 2024 Total %",
+              "nativeQueryRef": "Share of 2024 Total %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FEE_Monthly"
+                    }
+                  },
+                  "Property": "Season"
+                }
+              },
+              "queryRef": "FEE_Monthly.Season",
+              "nativeQueryRef": "Season"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Automated Signal & Anomaly Feed'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Exportable live feed · Hover charts above for Month Tooltip'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

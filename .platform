@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "INDIA_TOURISM_FEE_DASHBOARD"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "804371f4-0eeb-5ecb-8e08-0973bd9d3359"
+  }
+}

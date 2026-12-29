@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p01_command_center",
+    "p02_momentum_growth",
+    "p03_seasonality_inspector",
+    "p04_live_pulse_feed",
+    "p05_month_tooltip"
+  ],
+  "activePageName": "p01_command_center"
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "p05_month_tooltip",
+  "displayName": "Month Tooltip",
+  "displayOption": "FitToPage",
+  "height": 226,
+  "width": 360,
+  "type": "Tooltip",
+  "visibility": "HiddenInViewMode"
+}
